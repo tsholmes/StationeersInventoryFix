@@ -1,0 +1,12 @@
+<ModRepo>
+  <ModVersion
+    ModID="unlucky.inventoryfix"
+    Version="0.1.3"
+    Name="Inventory Window Fix"
+    Author="tom_is_unlucky"
+    Url="https://github.com/tsholmes/StationeersInventoryFix/releases/download/v0.1.3/InventoryFixMod-v0.1.3.zip"
+    Digest="sha256:a38237053373c5277dc2f56176ff68cb3001a769c7c5755b9c469939e36992df"
+  >
+    <Branch Value="" />
+  </ModVersion>
+</ModRepo>
